@@ -9,8 +9,8 @@ Video files for apps. Served by GitHub Pages.
 
 ## Play link
 ```
-https://kalax.github.io/video-resources/videos/<file-name>.mp4
+https://vnptmoney.github.io/video-resources/videos/<file-name>.mp4
 ```
-Example: https://kalax.github.io/video-resources/videos/sample.mp4
+Example: https://vnptmoney.github.io/video-resources/videos/sample.mp4
 
 Tip: encode with `-movflags +faststart` so the video starts playing fast.
